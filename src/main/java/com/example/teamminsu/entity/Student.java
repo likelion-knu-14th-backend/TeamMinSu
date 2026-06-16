@@ -39,10 +39,6 @@ public class Student {
         this.major = major;
     }
 
-    public void setProfile(Profile profile) {
-        
-    }
-
     @Column(unique = true, nullable = false)
     private String email;
 
@@ -51,4 +47,7 @@ public class Student {
 
     @Enumerated(EnumType.STRING)
     private Role role;
+
+    private String provider;
+    private String providerId;
 }
