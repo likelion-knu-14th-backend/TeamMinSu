@@ -33,6 +33,10 @@ public class Student {
     @Enumerated(EnumType.STRING)
     private Role role;
 
+    // 소셜로그인, 일반로그인 구분
+    private String provider;
+    private String providerId;
+
 
 //    private String major;
 
