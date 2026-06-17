@@ -10,4 +10,5 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
     boolean existsByEmail(String email);
     // 로그인 시 이메일로 학생 조회
     Optional<Student> findByEmail(String email);
+    Optional<Student> findByProviderAndProviderId(String provider, String providerId);
 }
